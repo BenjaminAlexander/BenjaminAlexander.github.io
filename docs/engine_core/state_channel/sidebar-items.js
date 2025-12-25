@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"enum":["Message","StateReceiverError"],"struct":["MostRecentState","StateReceiver","StateSender"]};

@@ -1,1 +1,0 @@
-window.SIDEBAR_ITEMS = {"struct":["SmoothArguments"],"trait":["Smooth"]};

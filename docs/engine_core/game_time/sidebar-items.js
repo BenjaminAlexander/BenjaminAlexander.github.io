@@ -1,1 +1,0 @@
-window.SIDEBAR_ITEMS = {"mod":["frame_duration","frame_index","game_timer_scheduler","ping","start_time"]};

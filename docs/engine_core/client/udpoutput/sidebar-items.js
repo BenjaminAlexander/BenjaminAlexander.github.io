@@ -1,1 +1,0 @@
-window.SIDEBAR_ITEMS = {"enum":["UdpOutputEvent"],"struct":["EventHandler","UdpOutput"]};

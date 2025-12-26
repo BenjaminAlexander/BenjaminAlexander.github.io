@@ -1,1 +1,0 @@
-window.SIDEBAR_ITEMS = {"enum":["ServerCoreEvent","State"],"struct":["ListeningCore","RunningCore","ServerCore","ServerCoreEventHandler"]};

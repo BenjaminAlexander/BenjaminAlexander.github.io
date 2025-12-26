@@ -1,1 +1,0 @@
-window.SIDEBAR_ITEMS = {"constant":["COUNT_INDEX","FRAGMENT_HEADER_SIZE","ID_INDEX","INDEX_INDEX"],"struct":["MessageFragment"]};

@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"enum":["ClientProvidedInput","FrameInput","FrameState","PresentInput","StateReceiverError"],"struct":["Client","CurrentFrame","FrameDuration","FrameIndex","InitialInformation","MostRecentState","Server","SmoothArguments","SmoothReceiver","StartTime","StateReceiver"],"trait":["AggregateInput","Play","Smooth"]};

@@ -1,1 +1,0 @@
-window.SIDEBAR_ITEMS = {"constant":["CLIENT_ERROR_WARN_DURATION","TICK_LATENESS_WARN_DURATION"],"struct":["GameTimerScheduler"]};

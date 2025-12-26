@@ -1,1 +1,0 @@
-window.SIDEBAR_ITEMS = {"mod":["frame","frame_index_and_state","frame_manager","input_coordinates","observe_frames"]};

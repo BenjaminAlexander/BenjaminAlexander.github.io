@@ -1,1 +1,0 @@
-window.SIDEBAR_ITEMS = {"mod":["clientcore","clientgametimeobserver","clientmanagerobserver","tcpinput","tcpoutput","udpinput","udpoutput"]};

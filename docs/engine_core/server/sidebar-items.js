@@ -1,1 +1,0 @@
-window.SIDEBAR_ITEMS = {"mod":["clientaddress","remoteudppeer","serverconfig","servercore","servermanagerobserver","tcpconnectionhandler","tcpinput","tcpoutput","udphandler","udpinput","udpoutput"]};
